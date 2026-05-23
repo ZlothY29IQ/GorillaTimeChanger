@@ -290,16 +290,14 @@
 
     <ItemGroup>
       <None Remove="Resources\NoRain.png" />
-      <EmbeddedResource Include="Resources\Clear.png" />
       <None Remove="Resources\Sunset.png" />
-      <EmbeddedResource Include="Resources\Evening.png" />
       <None Remove="Resources\Night.png" />
-      <EmbeddedResource Include="Resources\Night.png" />
       <None Remove="Resources\Rain.png" />
-      <EmbeddedResource Include="Resources\Rain.png" />
       <None Remove="Resources\Morning.png" />
-      <EmbeddedResource Include="Resources\Morning.png" />
       <None Remove="Resources\icons8-sun-100.png" />
-      <EmbeddedResource Include="Resources\Day.png" />
+    </ItemGroup>
+
+    <ItemGroup>
+      <EmbeddedResource Include="Resources\gtc" />
     </ItemGroup>
 </Project>
